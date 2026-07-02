@@ -1,0 +1,42 @@
+# CMake build output
+/build/
+/build*/
+
+# CTest run output
+/Testing/
+
+# compile database
+compile_commands.json
+
+# compiled objects / libraries / binaries
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+/ccw
+
+# Wallet data and secrets. Real key material must live outside the repo.
+/keys/
+/mothballed/
+/wallet/
+/wallet.vault
+/labels.tsv
+*.key
+*.pem
+*.p12
+*.env
+.env
+
+# Local submodule checkout metadata is managed by git.
+/.git/modules/
+
+# editor / OS cruft
+.DS_Store
+*~
+*.swp
+*.swo
+*.orig
+.idea/
+.vscode/

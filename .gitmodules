@@ -1,0 +1,3 @@
+[submodule "external/chain_c"]
+	path = external/chain_c
+	url = ../chain_c.git

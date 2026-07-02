@@ -1,0 +1,37 @@
+chain_c_wallet
+Copyright 2026 chain_c_wallet contributors
+
+This product includes software developed by the chain_c_wallet contributors.
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+
+================================================================================
+Relationship to chain_c
+================================================================================
+
+chain_c_wallet is a wallet/front-end project built on the chain_c core library.
+The chain_c project is distributed as its own repository and is consumed by this
+repository as the git submodule external/chain_c.
+
+================================================================================
+Third-party and linked components
+================================================================================
+
+chain_c_wallet does not vendor third-party code directly. It links against
+chain_c and, transitively, chain_c's documented dependencies:
+
+- libsecp256k1 (ECDSA)            - MIT
+- OpenSSL libcrypto (SHA/BN/AES)  - Apache License 2.0
+- libcurl (HTTP)                  - curl license (MIT/X-style)
+
+See external/chain_c/NOTICE for chain_c's vendored components and provenance.
